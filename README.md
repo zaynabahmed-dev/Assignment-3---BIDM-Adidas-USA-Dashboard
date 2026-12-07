@@ -37,8 +37,8 @@ python olap_analysis.py
 
 ## How to Run Locally
 ```bash
-git clone [https://github.com/YOUR-USERNAME/bidm-adidas-usa-dashboard.git](https://github.com/YOUR-USERNAME/bidm-adidas-usa-dashboard.git)
-cd bidm-adidas-usa-dashboard
+git clone https://github.com/zaynabahmed-dev/Assignment-3---BIDM-Adidas-USA-Dashboard.git
+cd Assignment-3---BIDM-Adidas-USA-Dashboard
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
