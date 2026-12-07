@@ -1,14 +1,14 @@
 # Adidas US Sales Dashboard (BIDM — Section 5, Assignment 3)
 
-An interactive Business Intelligence dashboard built with Python, Pandas, Plotly, and Streamlit to analyze 9,648 Adidas US retail transactions (2020–2021).
+An interactive Business Intelligence dashboard and OLAP analysis suite built with Python, Pandas, Plotly, and Streamlit to analyze Adidas US retail sales, profitability, and channel performance across 2020–2021.
 
-## Live App
-- **Streamlit Cloud:** 
+## Live Links
+- **Streamlit Cloud:** https://assignment-3---bidm-adidas-usa-dashboard-wsgsngpbbqmhmx5yyeveu.streamlit.app/
+- **GitHub Repository:** https://github.com/zaynabahmed-dev/Assignment-3---BIDM-Adidas-USA-Dashboard
 
-## Dataset Overview
-- **Source:** Kaggle (Adidas US Sales Datasets)
-- **File Path:** `data/Adidas US Sales Datasets.xlsx`
-- **Coverage:** 9,648 rows across 6 retailers, 5 US regions, 6 product categories, and 3 sales methods.
+## Dataset & Preprocessing
+- **Source:** Adidas US Sales Dataset (9,648 transactions across 5 US regions, 6 product categories, 6 retailers, and 3 sales channels).
+- **Cleaning (`app.py`):** Strips currency symbols and percentage signs, converts dates and numeric metrics, recalculates `Operating Margin %` dynamically from aggregated totals (`SUM(Operating Profit) / SUM(Total Sales)`) to avoid ratio-averaging distortion, and fills missing values safely.
 - **Loading:** Uses a relative path (`Path(__file__).parent`) with `@st.cache_data` for fast filtering.
 
 ## Key Features
@@ -30,22 +30,17 @@ Includes a standalone script demonstrating core OLAP operations on the dataset:
 - **Pivot & Cube Views:** Rotating Region × Sales Method tables and comparing ROLAP, MOLAP, and HOLAP approaches.
 
 Run the script via:
-```bash
-python olap_analysis.py
-
-```
+`python olap_analysis.py`
 
 ## How to Run Locally
-```bash
-git clone https://github.com/zaynabahmed-dev/Assignment-3---BIDM-Adidas-USA-Dashboard.git
-cd Assignment-3---BIDM-Adidas-USA-Dashboard
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-streamlit run app.py
-```
+`git clone https://github.com/zaynabahmed-dev/Assignment-3---BIDM-Adidas-USA-Dashboard.git`
+`cd Assignment-3---BIDM-Adidas-USA-Dashboard`
+`python -m venv .venv`
+`.venv\Scripts\Activate.ps1`
+`pip install -r requirements.txt`
+`streamlit run app.py`
 
 ## Key Recommendations
-1. **Protect Margins on High-Volume Items:** Monitor months where sales grow while margins dip, and avoid excessive discounting on top-selling footwear lines.
-2. **Focus Expansion on High-Performing Regions:** Allocate additional marketing budget to leading regions like the West while reviewing pricing strategies in lower-margin areas.
-3. **Prioritize Profitable Sales Channels:** Shift inventory and promotional focus toward the sales channels delivering the highest operating profit per unit.
+1. **Expand Online & Outlet Presence:** Online and Outlet channels deliver higher operating margins than In-store retail; shifting inventory and digital marketing toward Online channels improves net profitability.
+2. **Optimize Midwest Pricing & Costs:** The Midwest region lags behind the West and Northeast in both revenue and margin—reviewing discounting rules and retailer terms there can lift overall margin.
+3. **Capitalize on Q3 Peak Demand:** Sales peak during Q3 (summer/back-to-school); aligning stock replenishment ahead of July maximizes high-margin unit turnover.
