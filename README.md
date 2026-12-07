@@ -1,4 +1,4 @@
-# Adidas US Sales Dashboard (BIDM — Section 5, Assignment 3)
+# Adidas US Sales Dashboard 
 
 An interactive Business Intelligence dashboard and OLAP analysis suite built with Python, Pandas, Plotly, and Streamlit to analyze Adidas US retail sales, profitability, and channel performance across 2020–2021.
 
