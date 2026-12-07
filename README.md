@@ -44,3 +44,23 @@ Run the script via:
 1. **Expand Online & Outlet Presence:** Online and Outlet channels deliver higher operating margins than In-store retail; shifting inventory and digital marketing toward Online channels improves net profitability.
 2. **Optimize Midwest Pricing & Costs:** The Midwest region lags behind the West and Northeast in both revenue and margin—reviewing discounting rules and retailer terms there can lift overall margin.
 3. **Capitalize on Q3 Peak Demand:** Sales peak during Q3 (summer/back-to-school); aligning stock replenishment ahead of July maximizes high-margin unit turnover.
+
+## Dashboard Screenshots
+<img width="1920" height="872" alt="Screenshot 1" src="https://github.com/user-attachments/assets/16d5057b-6bfc-4c0c-b0f4-d06719ef18d1" />
+
+<img width="1920" height="858" alt="Screenshot 2" src="https://github.com/user-attachments/assets/847b6b22-0174-4e97-88df-6186001cbcf0" />
+
+<img width="1920" height="841" alt="Screenshot 3" src="https://github.com/user-attachments/assets/d99cf95b-bb0f-48ad-a534-ee1829a9604b" />
+
+<img width="1920" height="903" alt="Screenshot  4" src="https://github.com/user-attachments/assets/31215034-da97-4cb5-895a-5446afe7222e" />
+
+<img width="1920" height="889" alt="Screenshot 5" src="https://github.com/user-attachments/assets/64d065c6-7eed-47a2-b584-dcafc0784af1" />
+
+<img width="1920" height="824" alt="Screenshot 6" src="https://github.com/user-attachments/assets/0df79217-06ef-40c2-a410-c2b01fc0c8d1" />
+
+<img width="1920" height="877" alt="Screenshot 7" src="https://github.com/user-attachments/assets/5d3c87be-448a-4f31-96cc-9df0508ce376" />
+
+
+
+
+
